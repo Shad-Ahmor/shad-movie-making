@@ -404,3 +404,23 @@ Use `blender-mcp` whenever a scene needs real 3D geometry, volumetric lighting, 
    - Use **`BLENDER_EEVEE_NEXT`** (or `BLENDER_EEVEE`) with `taa_render_samples = 32–64` and Metal/GPU acceleration (`1920×1080` or `1080×1920`, or `3840×2160` if user chose 4K).
    - Render as PNG frame sequence (`frame_0001.png`...) into `<project_dir>/blender_frames/` so any interrupted render can resume cleanly, then encode to `yuv420p` H.264 MP4 (`-framerate 60 -c:v libx264 -crf 16 -pix_fmt yuv420p`) and composite audio/captions/SFX via FFmpeg or Remotion.
    - Verify output via `ffprobe` + `read_file` on a rendered frame before mixing into the final movie.
+
+---
+
+## 🎙️ Sarvam AI Voiceover Generator (No Login Required — `sarvam_tts_generate.mjs`)
+When the creator has only a **script or topic** (no recorded narration audio yet), generate studio-grade Hindi / Hinglish / Indian-English voiceovers directly inside `/shad-movie-making` using `https://www.sarvam.ai/` (zero login or API key needed):
+
+1. **MANDATORY 2 Questions Before Generating (`ask_question`):**
+   - **Voice Gender:** `Male` (Shubh / Anand) or `Female` (Aparna / Ishita / Roopa).
+   - **Audio Model / Scene:** `(Recommended) Storytelling — 48 kHz Hinglish (Roopa / Anand, Bulbul V4)` or `Voice agent — 24 kHz Hindi (Aparna / Shubh, Bulbul V4 Flash)` / `Collections` / `Healthcare` / `Telephony`.
+2. **Generate & Losslessly Capture Audio (`scripts/sarvam_tts_generate.mjs`):**
+   - Split scripts > `1,800` characters at sentence boundaries and concatenate with `ffmpeg`.
+   - Run (`BypassSandbox: true`, needs network + Chrome/Playwright):
+     ```bash
+     node ~/.gemini/config/skills/shad-movie-making/scripts/sarvam_tts_generate.mjs \
+       --text "आपका टेक्स्ट यहाँ लिखें" \
+       --gender female \
+       --scene Storytelling \
+       --out <project_dir>/narration.mp3
+     ```
+   - Supports `--cdp http://127.0.0.1:9222` to reuse an active Chrome session, intercepts raw audio bytes cleanly in memory, pads a clean `0.35s` tail, and outputs ready-to-transcribe `48 kHz` audio for `srt_preintro.py` and the main video pipeline.
