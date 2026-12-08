@@ -413,9 +413,9 @@ When the creator has only a **script or topic** (no recorded narration audio yet
 1. **MANDATORY 2 Questions Before Generating (`ask_question`):**
    - **Voice Gender:** `Male` (Shubh / Anand) or `Female` (Aparna / Ishita / Roopa).
    - **Audio Model / Scene:** `(Recommended) Storytelling — 48 kHz Hinglish (Roopa / Anand, Bulbul V4)` or `Voice agent — 24 kHz Hindi (Aparna / Shubh, Bulbul V4 Flash)` / `Collections` / `Healthcare` / `Telephony`.
-2. **Generate & Losslessly Capture Audio (`scripts/sarvam_tts_generate.mjs`):**
+2. **Generate & Losslessly Capture Audio (`scripts/sarvam_tts_generate.mjs` — Upgraded Raw CDP + Normal Incognito Chrome):**
    - Split scripts > `1,800` characters at sentence boundaries and concatenate with `ffmpeg`.
-   - Run (`BypassSandbox: true`, needs network + Chrome/Playwright):
+   - Run (`BypassSandbox: true`, needs network + normal Chrome):
      ```bash
      node ~/.gemini/config/skills/shad-movie-making/scripts/sarvam_tts_generate.mjs \
        --text "आपका टेक्स्ट यहाँ लिखें" \
@@ -423,4 +423,6 @@ When the creator has only a **script or topic** (no recorded narration audio yet
        --scene Storytelling \
        --out <project_dir>/narration.mp3
      ```
-   - Supports `--cdp http://127.0.0.1:9222` to reuse an active Chrome session, intercepts raw audio bytes cleanly in memory, pads a clean `0.35s` tail, and outputs ready-to-transcribe `48 kHz` audio for `srt_preintro.py` and the main video pipeline.
+   - **Human-Like Normal Incognito Chrome + 11-Step Pipeline (Mandatory Every Time):**
+     - Connects via **raw CDP WebSocket** to normal Google Chrome (`--incognito` on port `9333`, `~/.sarvam_chrome_profile`, zero Playwright automation flags) — never closes/reopens Chrome repeatedly; if manual verification is needed, keeps Chrome open (`WAITING_FOR_MANUAL_VERIFICATION`) and retries on `\n` (`manage_task` `send_input`).
+     - Executes: `sarvam.ai` open → Inspect (`Application` tab) → Clear Browser Cache & Site Data → Clear all IndexedDB → Clear all Local/Session/Extension Storage → Close Inspect → Hard Reload → `Text to Speech` tab → Select Voice Model (Scene) & Gender → Paste text → Click `Play <Voice>` / `Generate with <Voice>` → Capture raw audio bytes, pad `0.35s` tail, and output `48 kHz` stereo audio ready for `srt_preintro.py`.
