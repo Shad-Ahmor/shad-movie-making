@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "rules": [
+    "NEVER render modern city skylines, cars, or generic cartoons on historical/Islamic narration cues.",
+    "EVERY cue MUST resolve a topic-matched bg_asset and prop_asset from assets/images/ or assets/raw_footage/.",
+    "EVERY sacred cue (Prophet, Wife, Ahl al-Bayt) MUST replace any human figure with pure white SAFED_NOOR."
+  ],
+  "topics": [
+    {"id": "kaaba_rebuild_stone", "keywords": ["kaaba", "baitullah", "hajr", "aswad", "qibla", "buniyad"], "bg": "kaaba_night_glow.jpg", "prop": "sacred_arch_lantern.jpg", "style": "t24_pawn_3d"},
+    {"id": "nuh_ark_build", "keywords": ["kashti", "lakdi", "tameer", "sawaar"], "bg": "bg_deep_ocean_storm.jpg", "prop": "prop_wooden_ship.png", "style": "t23_scene"},
+    {"id": "nuh_flood_waves", "keywords": ["toofan", "paani", "sailab", "barasne", "doobne"], "bg": "bg_deep_ocean_storm.jpg", "prop": "prop_wooden_ship.png", "style": "t23_scene"},
+    {"id": "nuh_son_wave_tragedy", "keywords": ["beta", "bete", "lehrein", "pahaad", "doob"], "bg": "mountain_wilderness_mist.jpg", "prop": "prop_wooden_ship.png", "style": "t23_scene"},
+    {"id": "qaum_idols_5", "keywords": ["wadd", "suwa", "yaghuth", "ya'uq", "nasr", "but", "buton", "moorti", "pooja"], "bg": "bg_ruins_ancient_pillars.jpg", "prop": "prop_idol_monolith.png", "style": "t22_paper_collage"},
+    {"id": "ibrahim_idols_broken", "keywords": ["toda", "tukde", "bada but", "sabha"], "bg": "bg_ruins_ancient_pillars.jpg", "prop": "prop_chiseled_rock.png", "style": "t22_paper_collage"},
+    {"id": "ibrahim_fire_cool", "keywords": ["aag", "jalane", "thandi", "salaamti"], "bg": "bg_fire_embers_inferno.jpg", "prop": "prop_olive_branch.png", "style": "t24_pawn_3d"},
+    {"id": "ibrahim_stars_sky", "keywords": ["sooraj", "chaand", "sitaare", "aasmaan"], "bg": "bg_starry_milkyway_night.jpg", "prop": "prop_oil_lamp_flame.png", "style": "t23_scene"},
+    {"id": "aad_palaces_wind", "keywords": ["aad", "hud", "imaarat", "ghamand", "hawa"], "bg": "bg_ruins_ancient_pillars.jpg", "prop": "prop_chiseled_rock.png", "style": "t24_pawn_3d"},
+    {"id": "thamud_rock_houses", "keywords": ["samood", "salih", "oontni", "chattan"], "bg": "mountain_wilderness_mist.jpg", "prop": "prop_camel_caravan.png", "style": "t23_scene"},
+    {"id": "safa_marwa_running", "keywords": ["safa", "marwa", "chakkar", "daudi", "pahadi"], "bg": "desert_dunes_sunset.jpg", "prop": "prop_palm_tree.png", "style": "t23_scene"},
+    {"id": "zamzam_spring", "keywords": ["zamzam", "chashma", "farishta", "pyaas", "boond"], "bg": "emerald_paradise_oasis.jpg", "prop": "prop_white_dove.png", "style": "t23_scene"},
+    {"id": "jurhum_birds_makkah", "keywords": ["jurhum", "parinde", "pakshi", "qafila", "makkah", "basti"], "bg": "desert_dunes_sunset.jpg", "prop": "prop_camel_caravan.png", "style": "t23_scene"},
+    {"id": "hajar_desert_valley", "keywords": ["hajarah", "ghaati", "registaan", "veeraan", "khajoor"], "bg": "desert_dunes_sunset.jpg", "prop": "prop_palm_tree.png", "style": "t24_pawn_3d"},
+    {"id": "quran_evidence_scroll", "keywords": ["quran", "bukhari", "riwaayat", "ibn", "abbas", "kaseer"], "bg": "ancient_scroll_parchment.jpg", "prop": "prop_quran_open_glow.png", "style": "t22_paper_collage"},
+    {"id": "prophetic_dawah_noor", "keywords": ["nuh", "nabi", "ibrahim", "ismail", "adam", "lut", "allah", "dua"], "bg": "sunrise_hope_horizon.jpg", "prop": "noor_prophet_veil_white.png", "style": "t24_pawn_3d"}
+  ]
+}

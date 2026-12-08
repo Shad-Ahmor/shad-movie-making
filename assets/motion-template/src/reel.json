@@ -1,0 +1,54 @@
+{
+  "fps": 30,
+  "music": "",
+  "scenes": [
+    {
+      "type": "giant",
+      "duration": 2.6,
+      "lines": ["Motion", "graphics", "*₹0* mein?"],
+      "caption": "Ek reel, *zero* kharcha"
+    },
+    {
+      "type": "price",
+      "duration": 3.6,
+      "title": "Reel quote",
+      "items": [
+        { "label": "Motion designer", "value": "₹₹₹" },
+        { "label": "Editing software", "value": "₹₹" },
+        { "label": "Time", "value": "2–3 din" }
+      ],
+      "total": "₹₹₹₹",
+      "stamp": "₹0",
+      "caption": "Ab ye sab *nahi* chahiye"
+    },
+    {
+      "type": "versus",
+      "duration": 3.6,
+      "left": { "title": "Bina template", "points": ["Text overlap", "Plain fade", "Har baar alag look"] },
+      "right": { "title": "Template ke saath", "points": ["Layout ready", "Smooth motion", "Apne colours"] },
+      "caption": "Farak *design* ka hai"
+    },
+    {
+      "type": "steps",
+      "duration": 4.2,
+      "title": "*5* steps",
+      "steps": ["Template folder kholo", "AI agent ko topic do", "Preview dekho", "Jo off lage, bolo", "Render"],
+      "caption": "Bas itna *karna* hai"
+    },
+    {
+      "type": "counter",
+      "duration": 2.8,
+      "value": 6,
+      "suffix": " scenes",
+      "label": "Ready to use · free",
+      "caption": "Sab *ready* hai"
+    },
+    {
+      "type": "cta",
+      "duration": 3.6,
+      "keyword": "TEMPLATE",
+      "dm": "Template + 3 prompts 📩",
+      "caption": "*TEMPLATE* likho, DM mein milega"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "free-motion-template",
+  "version": "1.0.0",
+  "description": "Free 9:16 motion-graphics reel template. Edit src/reel.json, preview, render. Works with any AI coding agent (Antigravity, Claude Code, Cursor).",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "preview": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Reel out/reel.mp4",
+    "still": "remotion still src/index.ts Reel out/frame.png --frame=60"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

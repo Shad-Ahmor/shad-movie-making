@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+*.mp4
+*.mov
+*.mp3
+*.ogg
+*.wav
+*.flac
+*.zip
+AI video Editor/exports/
+AI video Editor/bgm_library/
+AI video Editor/Brand Kit/er_shad_ahmor_watermark.png
